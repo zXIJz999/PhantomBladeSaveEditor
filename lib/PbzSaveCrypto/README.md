@@ -66,3 +66,7 @@ entry       container whose plaintext is an Oodle (Kraken) stream of the JSON
 Writing uses stored Oodle blocks (`CC 0A` + up to 0x40000 bytes), so rebuilt saves are larger than the originals.
 
 Fan tool, not affiliated with the developer or publisher. No game files or saves included.
+
+## License
+
+MIT with a credit requirement: if you use this code, credit zXIJz and link back here. See [LICENSE](LICENSE).

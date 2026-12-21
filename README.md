@@ -41,3 +41,7 @@ docs/FORMAT.md               what is inside a save
 ## Notes
 
 Fan tool, not affiliated with the developer or publisher. No game files or saves included. Back up your saves.
+
+## License
+
+MIT with a credit requirement: if you use this code, credit zXIJz and link back here. See [LICENSE](LICENSE).
