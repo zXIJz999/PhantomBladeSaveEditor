@@ -24,6 +24,14 @@ static class Program
             File.WriteAllText(tmp + ".txt", "same=" + same + " entries=" + b.Root.Count + " skipped=" + b.Skipped.Count + " bytes=" + new FileInfo(tmp).Length);
             return;
         }
+        if (args.Length >= 3 && args[0] == "--screenshots")
+        {
+            ApplicationConfiguration.Initialize();
+            DevExpress.XtraEditors.WindowsFormsSettings.EnableFormSkins();
+            UserLookAndFeel.Default.SetSkinStyle(SkinStyle.WXI, SkinSvgPalette.WXI.Darkness);
+            new MainForm().CaptureAll(args[1], args[2], args.Length > 3 ? args[3] : null);
+            return;
+        }
         if (args.Length == 2 && args[0] == "--selftest") { SelfTest(args[1]); return; }
         ApplicationConfiguration.Initialize();
         DevExpress.XtraEditors.WindowsFormsSettings.EnableFormSkins();

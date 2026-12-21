@@ -10,6 +10,15 @@ Dark-theme save editor for **Phantom Blade (PS5)**. Everything shows in plain En
 - Ability training, boss records, progress, difficulty
 - Settings saves, plus an "Every Value" tree for anything else
 
+## Screenshots
+
+![Add Items](docs/images/add-items.png)
+
+| | |
+|---|---|
+| ![Currency](docs/images/currency.png) | ![My Items](docs/images/my-items.png) |
+| ![Equipment](docs/images/equipment.png) | ![Ability Training](docs/images/ability-training.png) |
+
 ## Use it
 
 1. Decrypt your save with GarlicMgr (or similar). You get folders like `sdimg_PBZSaveGame`.

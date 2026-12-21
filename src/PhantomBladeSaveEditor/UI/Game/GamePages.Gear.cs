@@ -78,7 +78,7 @@ public sealed partial class MainForm
             if (Pick(doc!.Root[slot!], key, "AbilityNodes") is not JsonObject nodes) continue;
             secs.Add(key);
             foreach (var kv in nodes)
-                list.Add(R(PgAbility, kv.Key, label + " tree - " + AbilityName(kv.Key), "0 = locked, 1 = unlocked.", Kind.Number, new[] { key, "AbilityNodes" }, 0, 5));
+                list.Add(R(PgAbility, kv.Key, label + " tree - " + AbilityName(kv.Key), "0 = locked, 1 = unlocked.", Kind.Number, new[] { key, "AbilityNodes" }, 0, 1));
         }
         if (list.Count == 0) return;
         Func<Control?> bar = () =>
